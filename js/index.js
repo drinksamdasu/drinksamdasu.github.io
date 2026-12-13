@@ -303,6 +303,7 @@ function movePage(nextPage) {
     }
 
     currentPage = nextPage;
+    history.replaceState(null, "", "#" + pages[currentPage].id);
     pages[currentPage].inert = false;
     header.inert = currentPage !== 0;
     footer.inert = currentPage !== pages.length - 1;
