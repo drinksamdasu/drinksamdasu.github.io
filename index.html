@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>RE:CHORD</title>
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <!-- 상단바 -->
+    <header>
+      <p><a href="#main">RE:CHORD</a></p>
+      <nav>
+        <ul>
+          <li><a href="#discover">DISCOVER</a></li>
+          <li><a href="#records">RECORDS</a></li>
+          <li><a href="#playlist">PLAYLIST</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="typo" id="main">
+        <!-- 타이포 -->
+        <h1 aria-label="RE:CHORD">
+          <span class="typo-top">RE:</span>
+          <span class="typo-bottom">CHORD</span>
+        </h1>
+
+        <!-- 중앙 텍스트 -->
+        <div class="center-text">
+          <span>SIDE A</span>
+          <hr />
+          <span>33⅓ RPM</span>
+        </div>
+
+        <!-- 앨범 -->
+        <div class="album">
+          <img class="cover" src="assets/1_1.png" alt="RE:CHORD 앨범 커버" />
+          <img class="lp" src="assets/1_2.png" alt="" />
+        </div>
+      </section>
+
+      <!-- 하단 텍스트 -->
+      <div class="bottom-text">
+        <span>A PERSONAL MUSIC ARCHIVE</span>
+        <span>SCROLL ↓</span>
+      </div>
+
+      <!-- DISCOVER -->
+      <section class="discover" id="discover">
+        <h2>
+          <span class="discover-top">FIND</span>
+          <span class="discover-bottom">YOUR SOUND</span>
+        </h2>
+
+        <div class="search-area">
+          <form class="search-form">
+            <input
+              type="text"
+              id="search-input"
+              aria-label="음악 검색"
+              placeholder="Find your sound..."
+            />
+            <button type="submit">SEARCH</button>
+          </form>
+
+          <div class="result-scroll">
+            <table class="search-table">
+              <thead>
+                <tr>
+                  <th>NO.</th>
+                  <th>TITLE</th>
+                  <th>ARTIST</th>
+                  <th>ALBUM</th>
+                </tr>
+              </thead>
+              <tbody id="search-result"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECORDS -->
+      <section class="records" id="records">
+        <h2 class="records-top">RECORDS</h2>
+        <p class="records-side">ON REPEAT</p>
+
+        <div class="records-area">
+          <div class="records-bar">
+            <span>MY RECORD</span>
+          </div>
+
+          <!-- LP 진열 -->
+          <div class="records-list">
+            <div class="record-item">
+              <div class="record-disc">
+                <img src="assets/lp-1.png" alt="" />
+              </div>
+              <div class="record-title">너의 우주는(Universe_)</div>
+              <div class="record-artist">ONEWE</div>
+            </div>
+
+            <div class="record-item">
+              <div class="record-disc">
+                <img src="assets/lp-2.png" alt="" />
+              </div>
+              <div class="record-title">One By One</div>
+              <div class="record-artist">LUCY</div>
+            </div>
+
+            <div class="record-item">
+              <div class="record-disc">
+                <img src="assets/lp-3.png" alt="" />
+              </div>
+              <div class="record-title">LOVE</div>
+              <div class="record-artist">Leellamarz</div>
+            </div>
+
+            <div class="record-item">
+              <div class="record-disc">
+                <img src="assets/lp-4.png" alt="" />
+              </div>
+              <div class="record-title">로켓방정식의 저주</div>
+              <div class="record-artist">윤하</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLAYLIST -->
+      <section class="playlist" id="playlist">
+        <h2 class="playlist-top">PLAYLIST</h2>
+
+        <div class="playlist-area">
+          <!-- 음악 목록 -->
+          <div class="playlist-list">
+            <div class="playlist-bar">
+              <span>MY PLAYLIST</span>
+            </div>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/a7/43/25a74399-1257-1470-7ed0-d5d551796f2a/mzaf_16714383167173422438.plus.aac.p.m4a"
+            >
+              <span>01</span>
+              <span>너의 우주는(Universe_)</span>
+              <span>ONEWE</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/c8/25/4ec825a8-86a2-ddfc-fb47-300e7c35a2b6/mzaf_544784698842758673.plus.aac.p.m4a"
+            >
+              <span>02</span>
+              <span>One By One</span>
+              <span>LUCY</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/5c/3f/fe5c3f94-b7c9-2cda-92c7-fce07ef7ca92/mzaf_8605593577553683515.plus.aac.p.m4a"
+            >
+              <span>03</span>
+              <span>LOVE</span>
+              <span>Leellamarz</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/e4/dc/eae4dc1c-721c-06f3-a520-d28374c540bf/mzaf_11213713768831690531.plus.aac.p.m4a"
+            >
+              <span>04</span>
+              <span>로켓방정식의 저주</span>
+              <span>윤하</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/e2/4e/ade24e58-ceaa-011f-4ff0-60b83b4ce8d3/mzaf_13791806651521067531.plus.aac.p.m4a"
+            >
+              <span>05</span>
+              <span>Antifreeze</span>
+              <span>검정치마</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/c4/fb/7ac4fb12-cd50-11f9-c642-d04d9b1dad9d/mzaf_3381063867945041778.plus.aac.p.m4a"
+            >
+              <span>06</span>
+              <span>난기류</span>
+              <span>BIG Naughty</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/b2/84/dfb284e6-563c-5446-c66a-01623a4c7086/mzaf_3262891348203590622.plus.aac.p.m4a"
+            >
+              <span>07</span>
+              <span>COSMOS</span>
+              <span>B.I</span>
+            </button>
+
+            <button
+              type="button"
+              class="playlist-item"
+              data-src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/9d/9d/3a9d9d1c-b48f-cd0b-f3d8-3bd3ba4ca859/mzaf_658245217231806476.plus.aac.p.m4a"
+            >
+              <span>08</span>
+              <span>궤도(Orbit_)</span>
+              <span>ONEWE</span>
+            </button>
+          </div>
+
+          <!-- LP 플레이어 -->
+          <div class="playlist-player">
+            <div class="player-disc">
+              <img id="player-lp" src="assets/1_2.png" alt="" />
+            </div>
+
+            <!-- 현재 재생곡 -->
+            <div class="player-info" aria-live="polite">
+              <div id="player-title">너의 우주는(Universe_)</div>
+              <div id="player-artist">ONEWE</div>
+            </div>
+
+            <!-- 재생 버튼 -->
+            <div class="player-controls">
+              <button type="button" id="player-prev" aria-label="이전 곡">
+                ⏮
+              </button>
+              <button type="button" id="player-play" aria-label="재생">
+                ▶
+              </button>
+              <button type="button" id="player-next" aria-label="다음 곡">
+                ⏭
+              </button>
+            </div>
+
+            <!-- 재생 진행바 -->
+            <input
+              type="range"
+              id="player-progress"
+              aria-label="재생 위치"
+              min="0"
+              max="100"
+              value="0"
+            />
+
+            <!-- 볼륨 -->
+            <div class="player-volume-area">
+              <img id="player-volume-icon" src="assets/volume-up.png" alt="" />
+              <input
+                type="range"
+                id="player-volume"
+                aria-label="볼륨"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.5"
+              />
+            </div>
+            <audio id="player-audio"></audio>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 하단바 -->
+    <footer>
+      <span>2200945</span>
+      <span>A PERSONAL MUSIC ARCHIVE</span>
+      <a href="#main">TOP ↑</a>
+    </footer>
+
+    <div class="page-scrollbar">
+      <div class="page-scrollbar-thumb"></div>
+    </div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
